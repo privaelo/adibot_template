@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# never commit these even if you accidentally run colcon inside src/
+build/
+install/
+log/
+.vscode/
